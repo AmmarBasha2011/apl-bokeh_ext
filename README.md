@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة bokeh_ext للغة APL
 
 كلمات عربية للغة APL تلف bokeh.
